@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+/memory/
+/build/
+*.rknn
+*.npz
+book-pose-*.png
